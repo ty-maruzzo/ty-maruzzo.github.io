@@ -1,16 +1,44 @@
-# GitHub Pages
+# Computer Engineering Portfolio — Tyrone Maruzzo
 
-<img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
+A personal portfolio and educational website introducing computer engineering, embedded systems, and my experience building a self-hosted home lab.
 
-Hey ty-maruzzo!
+**Live website:** [ty-maruzzo.github.io](https://ty-maruzzo.github.io/)
 
-Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
+## About me
 
-Remember, it's self-paced so feel free to take a break! ☕️
+I'm a computer engineering student interested in the intersection of hardware, software, and artificial intelligence. My home lab is a hands-on environment for learning about operating systems, networking, virtualization, and self-hosted applications.
 
-[![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/ty-maruzzo/ty-maruzzo.github.io/issues/1)
+## What's on the website
 
----
+- **Computer engineering:** an introduction to the discipline, circuits, programming, and embedded systems.
+- **Project spotlight:** my home lab, built by repurposing a computer to host applications and services.
+- **Personalized applications:** the tools I use to explore self-hosting, privacy, and productivity.
+- **Career paths:** software engineering, firmware, embedded systems, and AI.
 
-&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
+## Technical overview
 
+| Technology | Purpose |
+| --- | --- |
+| HTML5 | Page structure and content |
+| CSS | Layout and visual styling |
+| Embedded images | Self-contained visual assets |
+| GitHub Pages | Static website hosting |
+
+The entire website is contained in `index.html`, including its styling and images. It requires no backend, database, external build tools, or package installation.
+
+## Run locally
+
+Clone the repository and open `index.html` in your browser.
+
+```bash
+git clone https://github.com/ty-maruzzo/ty-maruzzo.github.io.git
+cd ty-maruzzo.github.io
+```
+
+## Author
+
+**Tyrone Maruzzo** · Computer Engineering Student
+
+[GitHub profile](https://github.com/ty-maruzzo)
+
+The original website was created with ChatGPT assistance for layout and text. Image credits are included in the website.
